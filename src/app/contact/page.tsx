@@ -19,6 +19,9 @@ export const metadata: Metadata = {
 	title: 'Contact',
 	description:
 		'Contact MrFixIt IT Solutions via WhatsApp, email, or telephone. Remote IT support across Kenya where practical and appointment-only on-site visits in Kamakis, Ruiru, and nearby areas.',
+	alternates: {
+		canonical: '/contact',
+	},
 };
 
 const WHATSAPP_BASE = 'https://wa.me/254791326693';
@@ -47,7 +50,7 @@ const serviceEnquiries = [
 	{
 		title: 'Cybersecurity & Computer Security Consulting',
 		summary:
-			'Basic security assessments, website security reviews, firewall and endpoint configuration, system hardening, backup planning, and cybersecurity awareness.',
+			'Basic security assessments, website security reviews, vulnerability assessments with written authorisation and an agreed scope, firewall and endpoint configuration, system hardening, backup planning, and cybersecurity awareness.',
 		boundary:
 			'Security and vulnerability testing requires written authorisation and an agreed scope in advance.',
 		icon: ShieldCheck,

@@ -10,10 +10,22 @@ const quickLinks = [
 ];
 
 const services = [
-  "IT Support & Computer Maintenance",
-  "Cybersecurity Consulting",
-  "Website Design & Development",
-  "Network Troubleshooting",
+  {
+    label: "IT Support & Computer Maintenance",
+    href: "/services#it-support",
+  },
+  {
+    label: "Cybersecurity Consulting",
+    href: "/services#cybersecurity",
+  },
+  {
+    label: "Website Design & Development",
+    href: "/services#web-development",
+  },
+  {
+    label: "Network Troubleshooting",
+    href: "/services#network-infrastructure",
+  },
 ];
 
 export default function Footer() {
@@ -65,12 +77,12 @@ export default function Footer() {
             </h2>
             <ul className="mt-5 space-y-3">
               {services.map((service) => (
-                <li key={service}>
+                <li key={service.href}>
                   <Link
-                    href="/services"
+                    href={service.href}
                     className="text-sm text-slate-300 transition-colors hover:text-cyan"
                   >
-                    {service}
+                    {service.label}
                   </Link>
                 </li>
               ))}

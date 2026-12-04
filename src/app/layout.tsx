@@ -10,7 +10,13 @@ const inter = Inter({
 	display: 'swap',
 });
 
+const siteUrl = (
+	process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+	'https://mrfixit.mrfixitsolutions.workers.dev'
+).replace(/\/+$/, '');
+
 export const metadata: Metadata = {
+	metadataBase: new URL(siteUrl),
 	title: {
 		default: 'MrFixIt IT Solutions | Practical Technology Solutions',
 		template: '%s | MrFixIt IT Solutions',
@@ -19,6 +25,20 @@ export const metadata: Metadata = {
 		'Practical technology solutions for Kenyan businesses, individuals, households and educational institutions. IT support, cybersecurity consulting, website development and network troubleshooting.',
 	applicationName: 'MrFixIt IT Solutions',
 	category: 'technology',
+	openGraph: {
+		type: 'website',
+		siteName: 'MrFixIt IT Solutions',
+		locale: 'en_KE',
+		title: 'MrFixIt IT Solutions | Practical Technology Solutions',
+		description:
+			'Practical technology solutions for Kenyan businesses, individuals, households and educational institutions. IT support, cybersecurity consulting, website development and network troubleshooting.',
+	},
+	twitter: {
+		card: 'summary',
+		title: 'MrFixIt IT Solutions | Practical Technology Solutions',
+		description:
+			'Practical technology solutions for Kenyan businesses, individuals, households and educational institutions. IT support, cybersecurity consulting, website development and network troubleshooting.',
+	},
 };
 
 export default function RootLayout({

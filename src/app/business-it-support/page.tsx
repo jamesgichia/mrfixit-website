@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: "Business IT Support",
   description:
     "Dependable IT support for Kenyan small and medium-sized businesses, schools, and organisations without dedicated ICT personnel. Quotation-based remote and appointment-only on-site support.",
+  alternates: {
+    canonical: "/business-it-support",
+  },
 };
 
 const WHATSAPP_BASE = "https://wa.me/254791326693";
@@ -64,7 +67,7 @@ const supportAreas = [
       "Operating system and software installation and troubleshooting",
       "Performance optimisation and malware removal assistance",
       "Printer and peripheral configuration",
-      "Computer lab setup and maintenance (software installation, configuration, diagnostics, and routine maintenance only)",
+      "Computer lab software configuration, diagnostics, and routine maintenance only",
     ],
   },
   {

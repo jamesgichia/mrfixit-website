@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Learn about MrFixIt IT Solutions — an independent Kenyan IT services business providing practical, quotation-based IT support, cybersecurity consulting, website development, and network troubleshooting.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 const WHATSAPP_BASE = "https://wa.me/254791326693";
@@ -43,7 +46,7 @@ const serviceDivisions = [
   {
     title: "IT Support, Diagnostics & Computer Maintenance",
     description:
-      "Computer diagnostics and fault isolation, OS and software installation, performance optimisation, malware removal assistance, backup assistance, printer and peripheral configuration, and computer lab software and configuration maintenance.",
+      "Computer diagnostics and fault isolation, OS and software installation, performance optimisation, malware removal assistance, backup and recovery assistance, printer and peripheral configuration, and computer lab software configuration, diagnostics and routine maintenance.",
     boundary:
       "Diagnostics and software support only — excludes physical hardware repair and component replacement.",
     icon: Laptop,
@@ -51,7 +54,7 @@ const serviceDivisions = [
   {
     title: "Cybersecurity & Computer Security Consulting",
     description:
-      "Basic security assessments, website security reviews, vulnerability assessments with written authorisation, firewall and endpoint configuration, system hardening, backup planning, and cybersecurity awareness.",
+      "Basic security assessments, website security reviews, vulnerability assessments with written authorisation and an agreed scope, firewall and endpoint configuration, system hardening, backup planning, and cybersecurity awareness.",
     boundary:
       "Focuses on practical risk reduction without promising guaranteed cybersecurity protection or guaranteed data recovery.",
     icon: ShieldCheck,
@@ -69,7 +72,7 @@ const serviceDivisions = [
     description:
       "LAN and Wi-Fi connectivity troubleshooting, router and switch configuration, network fault diagnosis and isolation, internet connectivity diagnostics, performance assessment, and network security configuration.",
     boundary:
-      "Troubleshooting and configuration of existing infrastructure only — excludes Wi-Fi, internet, router/switch, structured cabling, new LAN deployment, and fibre installation.",
+      "Troubleshooting and configuration of existing infrastructure only — excludes Wi-Fi or internet installation, physical router or switch installation, structured cabling installation, new LAN infrastructure deployment, and fibre installation or termination.",
     icon: Network,
   },
 ];

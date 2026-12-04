@@ -16,9 +16,15 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Practical Technology Solutions for Kenyan Businesses",
+  title: {
+    absolute:
+      "MrFixIt IT Solutions | Practical Technology Solutions for Kenyan Businesses",
+  },
   description:
-    "MrFixIt IT Solutions provides IT support and diagnostics, cybersecurity consulting, website design and development, and network troubleshooting for Kenyan businesses, households, and schools.",
+    "MrFixIt IT Solutions provides practical technology solutions for Kenyan businesses, individuals, households, and educational institutions: IT support and diagnostics, cybersecurity consulting, website design and development, and network troubleshooting.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 const WHATSAPP_BASE = "https://wa.me/254791326693";
@@ -35,7 +41,7 @@ const serviceDivisions = [
   {
     title: "IT Support, Diagnostics & Computer Maintenance",
     description:
-      "Computer diagnostics and fault isolation, OS and software installation, performance optimisation, malware removal assistance, backup support, printer setup, and computer lab software maintenance.",
+      "Computer diagnostics and fault isolation, OS and software installation, performance optimisation, malware removal assistance, backup and recovery assistance, printer and peripheral configuration, and computer lab software configuration and routine maintenance.",
     boundary:
       "Diagnostics and software support only — no physical hardware repair or component replacement.",
     icon: Laptop,
@@ -46,7 +52,7 @@ const serviceDivisions = [
   {
     title: "Cybersecurity & Computer Security Consulting",
     description:
-      "Basic security assessments, website security reviews, vulnerability assessments with written authorisation, firewall and endpoint configuration, system hardening, backup planning, and security awareness.",
+      "Basic security assessments, website security reviews, vulnerability assessments with written authorisation and an agreed scope, firewall and endpoint configuration, system hardening, backup planning, and security awareness.",
     boundary:
       "Practical risk reduction and authorised assessments without unrealistic guarantees.",
     icon: ShieldCheck,
@@ -434,7 +440,7 @@ export default function HomePage() {
               How It Works
             </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
-              A straightforward process from enquiry to resolution
+              A straightforward process from enquiry to agreed support
             </h2>
           </div>
 

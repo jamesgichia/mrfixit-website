@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Services",
   description:
     "Explore MrFixIt IT Solutions services: IT support and computer diagnostics, cybersecurity consulting, website design and development, and network troubleshooting and configuration.",
+  alternates: {
+    canonical: "/services",
+  },
 };
 
 const WHATSAPP_BASE = "https://wa.me/254791326693";
@@ -45,7 +48,7 @@ const serviceDivisions = [
       "Malware removal assistance",
       "Backup and recovery assistance",
       "Printer and peripheral configuration",
-      "Computer lab setup and maintenance (software installation, configuration, diagnostics and routine maintenance)",
+      "Computer lab software configuration, diagnostics and routine maintenance",
     ],
     boundaryTitle: "Service scope boundary",
     boundaryText:

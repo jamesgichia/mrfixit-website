@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import MobileNavigation from "./MobileNavigation";
 
@@ -11,6 +14,8 @@ const navigation = [
 ];
 
 export default function Header() {
+  const pathname = usePathname();
+
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white shadow-sm">
       <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8 lg:px-10">
@@ -29,16 +34,29 @@ export default function Header() {
 
         <nav aria-label="Main navigation" className="hidden md:block">
           <ul className="flex items-center gap-5 lg:gap-7">
-            {navigation.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="whitespace-nowrap text-sm font-medium text-text-secondary transition-colors hover:text-cyan-accessible"
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
+            {navigation.map((item) => {
+              const isActive =
+                item.href === "/"
+                  ? pathname === "/"
+                  : pathname === item.href ||
+                    pathname.startsWith(`${item.href}/`);
+
+              return (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    aria-current={isActive ? "page" : undefined}
+                    className={
+                      isActive
+                        ? "whitespace-nowrap text-sm font-semibold text-cyan-accessible underline decoration-cyan-accessible decoration-2 underline-offset-8 transition-colors"
+                        : "whitespace-nowrap text-sm font-medium text-text-secondary transition-colors hover:text-cyan-accessible"
+                    }
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
