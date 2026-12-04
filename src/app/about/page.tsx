@@ -135,7 +135,7 @@ export default function AboutPage() {
   return (
     <>
       {/* 1. Company Introduction / Hero */}
-      <section className="bg-navy text-white">
+      <section className="border-b border-transparent bg-navy text-white dark:border-border">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-cyan">
@@ -177,14 +177,14 @@ export default function AboutPage() {
       </section>
 
       {/* 2. Mission, Purpose & Who We Serve */}
-      <section className="bg-white py-16 sm:py-20">
+      <section className="bg-background py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-6">
-              <p className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+              <p className="text-sm font-semibold uppercase tracking-wider text-accent">
                 Mission &amp; Purpose
               </p>
-              <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+              <h2 className="mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
                 Built around practical, dependable technology support
               </h2>
               <p className="mt-4 text-base leading-7 text-text-secondary">
@@ -203,7 +203,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-6">
               <div className="rounded-xl border border-border bg-surface-subtle p-6 sm:p-8">
-                <h3 className="text-base font-bold text-navy">
+                <h3 className="text-base font-bold text-heading">
                   Customers we serve
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-text-secondary">
@@ -218,7 +218,7 @@ export default function AboutPage() {
                     >
                       <CheckCircle2
                         size={18}
-                        className="mt-0.5 shrink-0 text-cyan-accessible"
+                        className="mt-0.5 shrink-0 text-accent"
                         aria-hidden="true"
                       />
                       <span>{group}</span>
@@ -229,7 +229,7 @@ export default function AboutPage() {
                 <div className="mt-6 border-t border-border pt-5">
                   <Link
                     href="/business-it-support"
-                    className="inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold text-navy transition-colors hover:text-cyan-accessible"
+                    className="inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold text-heading transition-colors hover:text-accent"
                   >
                     Learn about Business IT Support
                     <ArrowRight size={16} aria-hidden="true" />
@@ -246,10 +246,10 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
-              <p className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+              <p className="text-sm font-semibold uppercase tracking-wider text-accent">
                 What We Do
               </p>
-              <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+              <h2 className="mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
                 Four approved service divisions
               </h2>
               <p className="mt-4 text-base leading-7 text-text-secondary">
@@ -260,7 +260,7 @@ export default function AboutPage() {
 
             <Link
               href="/services"
-              className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-navy transition-colors hover:text-cyan-accessible"
+              className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-heading transition-colors hover:text-accent"
             >
               View full service details
               <ArrowRight size={16} aria-hidden="true" />
@@ -273,12 +273,12 @@ export default function AboutPage() {
               return (
                 <article
                   key={division.title}
-                  className="rounded-xl border border-border bg-white p-6 sm:p-8"
+                  className="rounded-xl border border-border bg-surface-primary p-6 sm:p-8"
                 >
-                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-navy">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading">
                     <Icon size={22} aria-hidden="true" />
                   </div>
-                  <h3 className="mt-5 text-xl font-bold text-navy">
+                  <h3 className="mt-5 text-xl font-bold text-heading">
                     {division.title}
                   </h3>
                   <p className="mt-3 text-sm leading-7 text-text-secondary">
@@ -295,13 +295,13 @@ export default function AboutPage() {
       </section>
 
       {/* 4. Approach & Service Delivery Philosophy */}
-      <section className="bg-white py-16 sm:py-20">
+      <section className="bg-background py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+            <p className="text-sm font-semibold uppercase tracking-wider text-accent">
               Our Approach
             </p>
-            <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+            <h2 className="mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
               How we deliver technology support
             </h2>
             <p className="mt-4 text-base leading-7 text-text-secondary">
@@ -322,11 +322,11 @@ export default function AboutPage() {
                   <div className="flex items-start gap-3">
                     <Icon
                       size={20}
-                      className="mt-1 shrink-0 text-cyan-accessible"
+                      className="mt-1 shrink-0 text-accent"
                       aria-hidden="true"
                     />
                     <div>
-                      <h3 className="text-lg font-bold text-navy">
+                      <h3 className="text-lg font-bold text-heading">
                         {principle.title}
                       </h3>
                       <p className="mt-2 text-sm leading-7 text-text-secondary">
@@ -342,7 +342,7 @@ export default function AboutPage() {
       </section>
 
       {/* 5. Customer Commitment */}
-      <section className="bg-navy py-16 text-white sm:py-20">
+      <section className="border-y border-transparent bg-navy py-16 text-white sm:py-20 dark:border-border">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-cyan">
@@ -391,13 +391,13 @@ export default function AboutPage() {
       {/* 6. Contact CTA */}
       <section className="border-t border-border bg-surface-subtle py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="rounded-2xl border border-border bg-white p-8 sm:p-10 lg:p-12">
+          <div className="rounded-2xl border border-border bg-surface-primary p-8 sm:p-10 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
-                <p className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+                <p className="text-sm font-semibold uppercase tracking-wider text-accent">
                   Get in Touch
                 </p>
-                <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+                <h2 className="mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
                   Have an IT question or need a quotation?
                 </h2>
                 <p className="mt-4 text-base leading-7 text-text-secondary">
@@ -408,20 +408,20 @@ export default function AboutPage() {
 
                 <ul className="mt-5 space-y-2 text-sm text-text-secondary">
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       Operating hours:
                     </strong>{" "}
                     Monday – Friday, 7:00 AM – 7:00 PM EAT
                   </li>
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       On-site visits:
                     </strong>{" "}
                     Strictly by confirmed appointment only (Kamakis, Ruiru and
                     nearby areas; remote support across Kenya where practical)
                   </li>
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       Walk-in visits:
                     </strong>{" "}
                     No physical office or walk-in customers
@@ -434,7 +434,7 @@ export default function AboutPage() {
                   href={GENERAL_WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-cyan-accessible"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-btn-primary-bg px-6 py-3 text-sm font-semibold text-btn-primary-text transition-colors hover:bg-btn-primary-hover-bg hover:text-btn-primary-hover-text"
                 >
                   Request a Quotation on WhatsApp
                   <ArrowUpRight size={18} aria-hidden="true" />
@@ -442,16 +442,16 @@ export default function AboutPage() {
 
                 <Link
                   href="/contact"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-surface-subtle px-6 py-3 text-sm font-semibold text-navy transition-colors hover:border-navy hover:bg-white"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-surface-subtle px-6 py-3 text-sm font-semibold text-heading transition-colors hover:border-heading hover:bg-surface-muted"
                 >
                   View Contact Page
                   <ArrowRight size={18} aria-hidden="true" />
                 </Link>
 
-                <div className="flex flex-wrap items-center justify-center gap-5 pt-1 text-sm font-semibold text-cyan-accessible">
+                <div className="flex flex-wrap items-center justify-center gap-5 pt-1 text-sm font-semibold text-accent">
                   <a
                     href="mailto:main.mrfixit@gmail.com"
-                    className="inline-flex min-h-10 items-center gap-1.5 transition-colors hover:text-navy"
+                    className="inline-flex min-h-10 items-center gap-1.5 transition-colors hover:text-heading"
                   >
                     <Mail size={16} aria-hidden="true" />
                     Email
@@ -459,7 +459,7 @@ export default function AboutPage() {
 
                   <a
                     href="tel:+254791326693"
-                    className="inline-flex min-h-10 items-center gap-1.5 transition-colors hover:text-navy"
+                    className="inline-flex min-h-10 items-center gap-1.5 transition-colors hover:text-heading"
                   >
                     <Phone size={16} aria-hidden="true" />
                     +254 791 326 693

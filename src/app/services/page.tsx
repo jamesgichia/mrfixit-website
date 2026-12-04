@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -54,6 +55,9 @@ const serviceDivisions = [
     boundaryText:
       "MrFixIt does not physically repair computer hardware or replace components. We diagnose and isolate faults and advise customers on appropriate repair or replacement options.",
     icon: Laptop,
+    imageSrc: "/images/service-it-support.webp",
+    imageAlt:
+      "Kenyan IT support specialist diagnosing a software issue on a laptop in a modern office",
     ctaLabel: "Enquire About IT Support",
     whatsappHref: whatsappUrl(
       "Hello MrFixIt IT Solutions, I need assistance with IT support, diagnostics, or computer maintenance."
@@ -78,6 +82,9 @@ const serviceDivisions = [
     boundaryText:
       "All security and vulnerability testing requires written customer authorisation and an agreed scope. We focus on practical risk reduction without promising guaranteed cybersecurity protection or guaranteed data recovery.",
     icon: ShieldCheck,
+    imageSrc: "/images/service-cybersecurity.webp",
+    imageAlt:
+      "Kenyan cybersecurity consultant reviewing a security assessment and firewall dashboard on a laptop",
     ctaLabel: "Enquire About Cybersecurity",
     whatsappHref: whatsappUrl(
       "Hello MrFixIt IT Solutions, I would like to enquire about cybersecurity and computer security consulting."
@@ -103,6 +110,9 @@ const serviceDivisions = [
     boundaryText:
       "Each website project is scoped and quoted based on your requirements and approved before work begins. (Note: MrFixIt's own website uses WhatsApp, email, and telephone links rather than a backend enquiry form.)",
     icon: Globe,
+    imageSrc: "/images/service-web-development.webp",
+    imageAlt:
+      "Kenyan web developer reviewing a responsive small-business website layout on a laptop",
     ctaLabel: "Enquire About Websites",
     whatsappHref: whatsappUrl(
       "Hello MrFixIt IT Solutions, I would like to enquire about website design and development."
@@ -127,6 +137,9 @@ const serviceDivisions = [
     boundaryText:
       "MrFixIt provides network troubleshooting and configuration only. This division excludes Wi-Fi and internet installation, physical router and switch installation, structured cabling installation, new LAN infrastructure deployment, and fibre installation and termination.",
     icon: Network,
+    imageSrc: "/images/service-network-troubleshooting.webp",
+    imageAlt:
+      "Kenyan IT specialist examining network connectivity diagnostics and configuration metrics on a laptop",
     ctaLabel: "Enquire About Network Support",
     whatsappHref: whatsappUrl(
       "Hello MrFixIt IT Solutions, I need assistance with network troubleshooting or configuration."
@@ -138,7 +151,7 @@ export default function ServicesPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="bg-navy text-white">
+      <section className="border-b border-transparent bg-navy text-white dark:border-border">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-cyan">
@@ -184,22 +197,22 @@ export default function ServicesPage() {
             className={
               isMuted
                 ? "scroll-mt-24 border-y border-border bg-surface-subtle py-16 sm:py-20"
-                : "scroll-mt-24 bg-white py-16 sm:py-20"
+                : "scroll-mt-24 bg-background py-16 sm:py-20"
             }
           >
             <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
               <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
                 <div className="lg:col-span-5">
                   <div className="flex items-center gap-3">
-                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-navy">
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading">
                       <Icon size={22} aria-hidden="true" />
                     </div>
-                    <span className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+                    <span className="text-sm font-semibold uppercase tracking-wider text-accent">
                       {division.eyebrow}
                     </span>
                   </div>
 
-                  <h2 className="mt-4 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+                  <h2 className="mt-4 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
                     {division.title}
                   </h2>
 
@@ -207,12 +220,25 @@ export default function ServicesPage() {
                     {division.summary}
                   </p>
 
+                  <div className="mt-6 overflow-hidden rounded-xl border border-border bg-surface-muted">
+                    <div className="aspect-video w-full overflow-hidden">
+                      <Image
+                        src={division.imageSrc}
+                        alt={division.imageAlt}
+                        width={1200}
+                        height={675}
+                        loading="lazy"
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  </div>
+
                   <div className="mt-6 flex flex-wrap gap-3">
                     <a
                       href={division.whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-cyan-accessible"
+                      className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-btn-primary-bg px-5 py-3 text-sm font-semibold text-btn-primary-text transition-colors hover:bg-btn-primary-hover-bg hover:text-btn-primary-hover-text"
                     >
                       {division.ctaLabel}
                       <ArrowUpRight size={18} aria-hidden="true" />
@@ -220,7 +246,7 @@ export default function ServicesPage() {
 
                     <a
                       href="mailto:main.mrfixit@gmail.com"
-                      className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-white px-5 py-3 text-sm font-semibold text-navy transition-colors hover:border-navy"
+                      className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-surface-primary px-5 py-3 text-sm font-semibold text-heading transition-colors hover:border-heading"
                     >
                       <Mail size={16} aria-hidden="true" />
                       Email Enquiry
@@ -232,11 +258,11 @@ export default function ServicesPage() {
                   <div
                     className={
                       isMuted
-                        ? "rounded-xl border border-border bg-white p-6 sm:p-8"
+                        ? "rounded-xl border border-border bg-surface-primary p-6 sm:p-8"
                         : "rounded-xl border border-border bg-surface-subtle p-6 sm:p-8"
                     }
                   >
-                    <h3 className="text-base font-bold text-navy">
+                    <h3 className="text-base font-bold text-heading">
                       Included services
                     </h3>
 
@@ -248,7 +274,7 @@ export default function ServicesPage() {
                         >
                           <CheckCircle2
                             size={18}
-                            className="mt-0.5 shrink-0 text-cyan-accessible"
+                            className="mt-0.5 shrink-0 text-accent"
                             aria-hidden="true"
                           />
                           <span>{item}</span>
@@ -260,11 +286,11 @@ export default function ServicesPage() {
                       <div className="flex items-start gap-2.5">
                         <Info
                           size={18}
-                          className="mt-0.5 shrink-0 text-navy"
+                          className="mt-0.5 shrink-0 text-heading"
                           aria-hidden="true"
                         />
                         <div className="text-xs leading-6 text-text-secondary sm:text-sm">
-                          <strong className="font-semibold text-navy">
+                          <strong className="font-semibold text-heading">
                             {division.boundaryTitle}:
                           </strong>{" "}
                           {division.boundaryText}
@@ -280,7 +306,7 @@ export default function ServicesPage() {
       })}
 
       {/* Business & Institutional Support Callout */}
-      <section className="bg-navy py-16 text-white sm:py-20">
+      <section className="border-y border-transparent bg-navy py-16 text-white sm:py-20 dark:border-border">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-8">
@@ -316,13 +342,13 @@ export default function ServicesPage() {
       {/* General Enquiry CTA */}
       <section className="border-t border-border bg-surface-subtle py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="rounded-2xl border border-border bg-white p-8 sm:p-10 lg:p-12">
+          <div className="rounded-2xl border border-border bg-surface-primary p-8 sm:p-10 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
-                <p className="text-sm font-semibold uppercase tracking-wider text-cyan-accessible">
+                <p className="text-sm font-semibold uppercase tracking-wider text-accent">
                   Request a Quotation
                 </p>
-                <h2 className="mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl">
+                <h2 className="mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl">
                   Not sure which service fits your situation?
                 </h2>
                 <p className="mt-4 text-base leading-7 text-text-secondary">
@@ -333,20 +359,20 @@ export default function ServicesPage() {
 
                 <ul className="mt-5 space-y-2 text-sm text-text-secondary">
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       Operating hours:
                     </strong>{" "}
                     Monday – Friday, 7:00 AM – 7:00 PM EAT
                   </li>
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       On-site visits:
                     </strong>{" "}
                     Strictly by confirmed appointment only (Kamakis, Ruiru and
                     nearby areas; remote support across Kenya where practical)
                   </li>
                   <li>
-                    <strong className="font-semibold text-navy">
+                    <strong className="font-semibold text-heading">
                       Walk-in visits:
                     </strong>{" "}
                     No physical office or walk-in customers
@@ -359,7 +385,7 @@ export default function ServicesPage() {
                   href={GENERAL_WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-navy px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-cyan-accessible"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-btn-primary-bg px-6 py-3 text-sm font-semibold text-btn-primary-text transition-colors hover:bg-btn-primary-hover-bg hover:text-btn-primary-hover-text"
                 >
                   Enquire on WhatsApp
                   <ArrowUpRight size={18} aria-hidden="true" />
@@ -367,7 +393,7 @@ export default function ServicesPage() {
 
                 <a
                   href="mailto:main.mrfixit@gmail.com"
-                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-surface-subtle px-6 py-3 text-sm font-semibold text-navy transition-colors hover:border-navy hover:bg-white"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-surface-subtle px-6 py-3 text-sm font-semibold text-heading transition-colors hover:border-heading hover:bg-surface-muted"
                 >
                   <Mail size={18} aria-hidden="true" />
                   Email main.mrfixit@gmail.com
@@ -375,7 +401,7 @@ export default function ServicesPage() {
 
                 <a
                   href="tel:+254791326693"
-                  className="inline-flex min-h-11 items-center justify-center gap-2 text-sm font-semibold text-cyan-accessible transition-colors hover:text-navy"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-heading"
                 >
                   <Phone size={16} aria-hidden="true" />
                   Call +254 791 326 693

@@ -1,5 +1,6 @@
 import Footer from '@/components/layout/Footer';
 import Header from '@/components/layout/Header';
+import { ThemeProvider } from '@/components/theme/ThemeProvider';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
@@ -41,27 +42,37 @@ export const metadata: Metadata = {
 	},
 };
 
+const themeInitScript = `(function(){try{var t=localStorage.getItem('mrfixit-theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light';}catch(e){}})();`;
+
 export default function RootLayout({
 	children,
 }: Readonly<{
 	children: React.ReactNode;
 }>) {
 	return (
-		<html lang='en' className={`${inter.variable} h-full antialiased`}>
-			<body className='flex min-h-full flex-col'>
-				<a
-					href='#main-content'
-					className='sr-only z-[100] rounded-md bg-white p-3 text-navy focus:not-sr-only focus:absolute focus:left-4 focus:top-4'>
-					Skip to main content
-				</a>
+		<html
+			lang='en'
+			suppressHydrationWarning
+			className={`${inter.variable} h-full antialiased`}>
+			<head>
+				<script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+			</head>
+			<body className='flex min-h-full flex-col bg-background text-foreground'>
+				<ThemeProvider>
+					<a
+						href='#main-content'
+						className='sr-only z-[100] rounded-md bg-surface-primary p-3 text-heading focus:not-sr-only focus:absolute focus:left-4 focus:top-4'>
+						Skip to main content
+					</a>
 
-				<Header />
+					<Header />
 
-				<main id='main-content' className='flex-1'>
-					{children}
-				</main>
+					<main id='main-content' className='flex-1'>
+						{children}
+					</main>
 
-				<Footer />
+					<Footer />
+				</ThemeProvider>
 			</body>
 		</html>
 	);

@@ -30,7 +30,7 @@ const services = [
 
 export default function Footer() {
   return (
-    <footer className="bg-navy text-white">
+    <footer className="border-t border-transparent bg-navy text-white dark:border-border">
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-10">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div>

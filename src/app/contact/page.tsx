@@ -95,7 +95,7 @@ export default function ContactPage() {
 	return (
 		<>
 			{/* 1. Contact Introduction */}
-			<section className='bg-navy text-white'>
+			<section className='border-b border-transparent bg-navy text-white dark:border-border'>
 				<div className='mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10'>
 					<div className='max-w-3xl'>
 						<p className='text-sm font-semibold uppercase tracking-wider text-cyan'>
@@ -134,13 +134,13 @@ export default function ContactPage() {
 			</section>
 
 			{/* 2. Direct Contact Channels */}
-			<section className='bg-white py-16 sm:py-20'>
+			<section className='bg-background py-16 sm:py-20'>
 				<div className='mx-auto max-w-7xl px-5 sm:px-8 lg:px-10'>
 					<div className='max-w-2xl'>
-						<p className='text-sm font-semibold uppercase tracking-wider text-cyan-accessible'>
+						<p className='text-sm font-semibold uppercase tracking-wider text-accent'>
 							Direct Channels
 						</p>
-						<h2 className='mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl'>
+						<h2 className='mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl'>
 							How to reach us
 						</h2>
 						<p className='mt-4 text-base leading-7 text-text-secondary'>
@@ -155,7 +155,7 @@ export default function ContactPage() {
 						<article className='flex flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 sm:p-8'>
 							<div>
 								<div className='flex items-center justify-between gap-3'>
-									<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-navy'>
+									<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading'>
 										<MessageSquare
 											size={22}
 											aria-hidden='true'
@@ -166,7 +166,7 @@ export default function ContactPage() {
 									</span>
 								</div>
 
-								<h3 className='mt-5 text-xl font-bold text-navy'>
+								<h3 className='mt-5 text-xl font-bold text-heading'>
 									WhatsApp
 								</h3>
 								<p className='mt-2 text-sm font-semibold text-text-primary'>
@@ -185,7 +185,7 @@ export default function ContactPage() {
 									href={GENERAL_WHATSAPP_URL}
 									target='_blank'
 									rel='noopener noreferrer'
-									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-navy px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-cyan-accessible'>
+									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg bg-btn-primary-bg px-5 py-2.5 text-sm font-semibold text-btn-primary-text transition-colors hover:bg-btn-primary-hover-bg hover:text-btn-primary-hover-text'>
 									Start WhatsApp Enquiry
 									<ArrowUpRight
 										size={18}
@@ -198,11 +198,11 @@ export default function ContactPage() {
 						{/* Email */}
 						<article className='flex flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 sm:p-8'>
 							<div>
-								<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-navy'>
+								<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading'>
 									<Mail size={22} aria-hidden='true' />
 								</div>
 
-								<h3 className='mt-5 text-xl font-bold text-navy'>
+								<h3 className='mt-5 text-xl font-bold text-heading'>
 									Business Email
 								</h3>
 								<p className='mt-2 break-all text-sm font-semibold text-text-primary'>
@@ -218,7 +218,7 @@ export default function ContactPage() {
 							<div className='mt-6 border-t border-border pt-5'>
 								<a
 									href='mailto:main.mrfixit@gmail.com'
-									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-border bg-white px-5 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-navy'>
+									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-border bg-surface-primary px-5 py-2.5 text-sm font-semibold text-heading transition-colors hover:border-heading'>
 									<Mail size={16} aria-hidden='true' />
 									Send Email
 								</a>
@@ -228,11 +228,11 @@ export default function ContactPage() {
 						{/* Telephone */}
 						<article className='flex flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 sm:p-8'>
 							<div>
-								<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-navy'>
+								<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading'>
 									<Phone size={22} aria-hidden='true' />
 								</div>
 
-								<h3 className='mt-5 text-xl font-bold text-navy'>
+								<h3 className='mt-5 text-xl font-bold text-heading'>
 									Business Telephone
 								</h3>
 								<p className='mt-2 text-sm font-semibold text-text-primary'>
@@ -248,7 +248,7 @@ export default function ContactPage() {
 							<div className='mt-6 border-t border-border pt-5'>
 								<a
 									href='tel:+254791326693'
-									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-border bg-white px-5 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-navy'>
+									className='inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-border bg-surface-primary px-5 py-2.5 text-sm font-semibold text-heading transition-colors hover:border-heading'>
 									<Phone size={16} aria-hidden='true' />
 									Call +254 791 326 693
 								</a>
@@ -262,25 +262,25 @@ export default function ContactPage() {
 			<section className='border-y border-border bg-surface-subtle py-16 sm:py-20'>
 				<div className='mx-auto max-w-7xl px-5 sm:px-8 lg:px-10'>
 					<div className='max-w-2xl'>
-						<p className='text-sm font-semibold uppercase tracking-wider text-cyan-accessible'>
+						<p className='text-sm font-semibold uppercase tracking-wider text-accent'>
 							Availability &amp; Coverage
 						</p>
-						<h2 className='mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl'>
+						<h2 className='mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl'>
 							Operating hours, service area, and appointment
 							policy
 						</h2>
 					</div>
 
 					<div className='mt-10 grid gap-6 md:grid-cols-3'>
-						<article className='rounded-xl border border-border bg-white p-6 sm:p-8'>
+						<article className='rounded-xl border border-border bg-surface-primary p-6 sm:p-8'>
 							<div className='flex items-start gap-3'>
 								<Clock
 									size={20}
-									className='mt-1 shrink-0 text-cyan-accessible'
+									className='mt-1 shrink-0 text-accent'
 									aria-hidden='true'
 								/>
 								<div>
-									<h3 className='text-lg font-bold text-navy'>
+									<h3 className='text-lg font-bold text-heading'>
 										Operating Hours
 									</h3>
 									<p className='mt-2 text-sm font-semibold text-text-primary'>
@@ -295,15 +295,15 @@ export default function ContactPage() {
 							</div>
 						</article>
 
-						<article className='rounded-xl border border-border bg-white p-6 sm:p-8'>
+						<article className='rounded-xl border border-border bg-surface-primary p-6 sm:p-8'>
 							<div className='flex items-start gap-3'>
 								<Globe
 									size={20}
-									className='mt-1 shrink-0 text-cyan-accessible'
+									className='mt-1 shrink-0 text-accent'
 									aria-hidden='true'
 								/>
 								<div>
-									<h3 className='text-lg font-bold text-navy'>
+									<h3 className='text-lg font-bold text-heading'>
 										Remote Support Across Kenya
 									</h3>
 									<p className='mt-2 text-sm leading-6 text-text-secondary'>
@@ -316,15 +316,15 @@ export default function ContactPage() {
 							</div>
 						</article>
 
-						<article className='rounded-xl border border-border bg-white p-6 sm:p-8'>
+						<article className='rounded-xl border border-border bg-surface-primary p-6 sm:p-8'>
 							<div className='flex items-start gap-3'>
 								<MapPin
 									size={20}
-									className='mt-1 shrink-0 text-cyan-accessible'
+									className='mt-1 shrink-0 text-accent'
 									aria-hidden='true'
 								/>
 								<div>
-									<h3 className='text-lg font-bold text-navy'>
+									<h3 className='text-lg font-bold text-heading'>
 										Initial On-Site Coverage
 									</h3>
 									<p className='mt-2 text-sm font-semibold text-text-primary'>
@@ -340,15 +340,15 @@ export default function ContactPage() {
 						</article>
 					</div>
 
-					<div className='mt-8 rounded-xl border border-border bg-white p-6 sm:p-8'>
+					<div className='mt-8 rounded-xl border border-border bg-surface-primary p-6 sm:p-8'>
 						<div className='flex items-start gap-3'>
 							<Info
 								size={20}
-								className='mt-0.5 shrink-0 text-navy'
+								className='mt-0.5 shrink-0 text-heading'
 								aria-hidden='true'
 							/>
 							<div className='text-sm leading-6 text-text-secondary'>
-								<strong className='font-semibold text-navy'>
+								<strong className='font-semibold text-heading'>
 									No physical office or walk-in service:
 								</strong>{' '}
 								MrFixIt IT Solutions has no physical office or
@@ -363,13 +363,13 @@ export default function ContactPage() {
 			</section>
 
 			{/* 4. Service-Specific WhatsApp Enquiries */}
-			<section className='bg-white py-16 sm:py-20'>
+			<section className='bg-background py-16 sm:py-20'>
 				<div className='mx-auto max-w-7xl px-5 sm:px-8 lg:px-10'>
 					<div className='max-w-2xl'>
-						<p className='text-sm font-semibold uppercase tracking-wider text-cyan-accessible'>
+						<p className='text-sm font-semibold uppercase tracking-wider text-accent'>
 							Enquire by Service
 						</p>
-						<h2 className='mt-2 text-2xl font-bold tracking-tight text-navy sm:text-3xl'>
+						<h2 className='mt-2 text-2xl font-bold tracking-tight text-heading sm:text-3xl'>
 							Pre-filled WhatsApp enquiries by service division
 						</h2>
 						<p className='mt-4 text-base leading-7 text-text-secondary'>
@@ -386,14 +386,14 @@ export default function ContactPage() {
 									key={service.title}
 									className='flex flex-col justify-between rounded-xl border border-border bg-surface-subtle p-6 sm:p-8'>
 									<div>
-										<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-white text-navy'>
+										<div className='inline-flex h-11 w-11 items-center justify-center rounded-lg bg-surface-muted text-heading'>
 											<Icon
 												size={22}
 												aria-hidden='true'
 											/>
 										</div>
 
-										<h3 className='mt-5 text-xl font-bold text-navy'>
+										<h3 className='mt-5 text-xl font-bold text-heading'>
 											{service.title}
 										</h3>
 
@@ -411,7 +411,7 @@ export default function ContactPage() {
 											href={service.whatsappHref}
 											target='_blank'
 											rel='noopener noreferrer'
-											className='inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-cyan-accessible transition-colors hover:text-navy'>
+											className='inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-accent transition-colors hover:text-heading'>
 											{service.ctaLabel}
 											<ArrowUpRight
 												size={16}
@@ -427,7 +427,7 @@ export default function ContactPage() {
 			</section>
 
 			{/* 5. Enquiry Instructions & Quotation Process */}
-			<section className='bg-navy py-16 text-white sm:py-20'>
+			<section className='border-t border-transparent bg-navy py-16 text-white sm:py-20 dark:border-border'>
 				<div className='mx-auto max-w-7xl px-5 sm:px-8 lg:px-10'>
 					<div className='grid gap-8 lg:grid-cols-12 lg:items-start'>
 						<div className='lg:col-span-6'>
